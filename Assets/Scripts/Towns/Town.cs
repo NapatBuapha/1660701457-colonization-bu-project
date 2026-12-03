@@ -1,6 +1,7 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class Town : MonoBehaviour
+public class Town : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField]
     protected Faction faction;
@@ -32,9 +33,6 @@ public class Town : MonoBehaviour
     protected SpriteRenderer flagSprite;
 
     [SerializeField]
-    protected GameManager gameManager;
-
-    [SerializeField]
     private int[] warehouse = new int[16];
     public int[] Warehouse { get { return warehouse; } set { warehouse = value; } }
 
@@ -50,6 +48,8 @@ public class Town : MonoBehaviour
     private int bellNum; //no. of bells produced in this turn
     public int BellNum { get { return bellNum; } set { bellNum = value; } }
 
+    [SerializeField]
+    protected GameManager gameManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -69,5 +69,40 @@ public class Town : MonoBehaviour
         faction = fact;
         flagSprite.sprite = fact.FlagIcon;
         townSprite.sprite = fact.TownIcon;
+    }
+
+    public void AccumulateToWarehouse()
+    {
+        for (int i = 0; i < 16; i++)
+        {
+            warehouse[i] += totalYieldThisTurn[i];
+        }
+    }
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        //Debug.Log("Mouse Click");
+        if (eventData.button == PointerEventData.InputButton.Left)
+        {
+            if (faction == gameManager.PlayerFaction)
+                gameManager.SetupCurrentTown(this);
+        }
+
+        if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            //Debug.Log($"To Move Hex:{curHex.X}, {curHex.Y}");
+            if (gameManager.CheckIfHexIsAdjacent(gameManager.CurUnit.CurHex, curHex))
+            {
+                if (faction == gameManager.PlayerFaction)//same side unit
+                {
+                    //Debug.Log("True");
+                    gameManager.CurUnit.PrepareMoveToHex(curHex);
+                }
+                else//diff side unit
+                {
+                    //Debug.Log($"{gameMgr.CurUnit} Attacks {townName}");
+                }
+            }
+        }
     }
 }

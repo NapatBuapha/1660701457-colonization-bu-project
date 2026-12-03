@@ -3,7 +3,6 @@ using TMPro;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 
 public class TerrainSlot : MonoBehaviour, IDropHandler
 {
@@ -60,13 +59,13 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-
+        
     }
 
     public void OnDrop(PointerEventData eventData)
@@ -76,6 +75,9 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
 
         GameObject unitObj = eventData.pointerDrag;
         UnitDrag unitDrag = unitObj.GetComponent<UnitDrag>();
+
+        if (unitDrag == null)
+            return;
 
         unitDrag.QuitOldTerrainSlot(); //old slot remove this labor
         unitDrag.WorkAtNewTerrainSlot(this); //this slot is remembered in this labor
@@ -88,14 +90,6 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
 
         uiMgr.SelectProfession(this);
     }
-
-    public void SelectYield(int i)
-    {
-        hex.YieldID = i;
-        AdjustActualYieldAndAccumulate();
-    }
-
-
 
     public void HexSlotInit(Hex hexData)
     {
@@ -119,7 +113,6 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         }
     }
 
-
     public GameObject GenerateYieldIcon(int i)
     {
         GameObject yieldObj = Instantiate(uiMgr.YieldIconPrefab, yieldParent);
@@ -138,7 +131,6 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         return yieldObj;
     }
 
-
     public void GenerateYieldIcons(int id)
     {
         yieldText.text = actualYield[id].ToString();
@@ -152,27 +144,18 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         uiMgr.SetupParentSpacing(actualYield[id], yieldParent, 64, 250);
     }
 
-    public void ConvertNormalToActualYield(int id)
-    {
-        if (hex.YieldID == -1)
-            return;
-
-        //Formula to Adjust NormalYield *
-
-
-        //convert normal Yield to actual yield
-        actualYield[id] = normalYield[id];
-    }
-
-    public void AdjustActualYieldAndAccumulate()
+    public void AdjustActualYield()
     {
         ConvertNormalToActualYield(hex.YieldID);
 
-        //accumulate actual yield to total production
-        gameMgr.CurTown.TotalYieldThisTurn[hex.YieldID] += actualYield[hex.YieldID];
-
         //generate all yield icons in one hex
         GenerateYieldIcons(hex.YieldID);
+    }
+
+    private void Accumulate()
+    {
+        //accumulate actual yield to total production
+        gameMgr.CurTown.TotalYieldThisTurn[hex.YieldID] += actualYield[hex.YieldID];
     }
 
     public void ReduceTownYield()
@@ -193,7 +176,8 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         yieldIconList.Clear();
         yieldText.gameObject.SetActive(false);
 
-        ReduceTownYield();
+        if (hex.YieldID == 0)
+            uiMgr.UpdateTotalFoodIcons();
     }
 
     private void SetupNormalYield()
@@ -202,15 +186,15 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         {
             normalYield[i] = hex.ResourceYield[i];
 
-            if (i == 4 || i == 5)
+            if (i == 4 || i == 5) //Fur or Lumber
             {
                 if (!hex.HasForest)
                     normalYield[i] = 0;
             }
-            else
+            else //Agriculture
             {
-                if(hex.HasForest)
-                    normalYield[i] -= 2;     
+                if (hex.HasForest)
+                    normalYield[i] -= 2; //Reduce agriculture
             }
 
             if (hex.HasTown)
@@ -221,6 +205,25 @@ public class TerrainSlot : MonoBehaviour, IDropHandler
         }
     }
 
+    public void SelectYield(int i)
+    {
+        hex.YieldID = i;
+        AdjustActualYield();
+        Accumulate();
+    }
 
+    public void ConvertNormalToActualYield(int id)
+    {
+        if (hex.YieldID == -1)
+            return;
+
+        //Formula to Adjust NormalYield *
+        int result = gameMgr.GetIfProductIDDoubledFromExpert(hex);
+
+        if (result == id)
+            actualYield[id] = normalYield[id] * 2;
+        else
+            //convert normal Yield to actual yield
+            actualYield[id] = normalYield[id];
+    }
 }
-
