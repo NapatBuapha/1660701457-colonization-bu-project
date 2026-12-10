@@ -9366,6 +9366,7 @@ GameObject:
   - component: {fileID: 1906666015}
   - component: {fileID: 1906666017}
   - component: {fileID: 1906666016}
+  - component: {fileID: 1906666018}
   m_Layer: 5
   m_Name: KingsCommandPanel
   m_TagString: Untagged
@@ -9414,7 +9415,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 592370987088946711, guid: 35d59a4f93ed383408b0ca6a46e61535, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -9432,6 +9433,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1906666014}
   m_CullTransparentMesh: 1
+--- !u!114 &1906666018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1906666014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c44d44822e9544ebb07e6ebcffe5fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeDependOnNation
+  targetImage: {fileID: 966982023}
+  nationSprites:
+  - {fileID: 592370987088946711, guid: 35d59a4f93ed383408b0ca6a46e61535, type: 3}
+  - {fileID: 7677905035433403721, guid: 2e19fab958df41a47b4d87bf804524b1, type: 3}
+  - {fileID: 2284997179997396379, guid: 7fe79eee3a4dde949ad48222f5ca6d82, type: 3}
+  - {fileID: -6886003744656573096, guid: 32f097dd5024f7c469abc085770a7223, type: 3}
+  - {fileID: 5515287824606772313, guid: 8f3af06652788c04ea0f38586a6ec715, type: 3}
 --- !u!1 &1908559841
 GameObject:
   m_ObjectHideFlags: 0

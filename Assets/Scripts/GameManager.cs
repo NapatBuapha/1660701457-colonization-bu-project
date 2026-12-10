@@ -806,7 +806,7 @@ public class GameManager : MonoBehaviour
 
     public void SetupDeadUnit(Unit deadUnit)
     {
-        Debug.Log(deadUnit);
+        if(deadUnit == null) return;
 
         Faction faction = deadUnit.Faction;
         Hex hex = deadUnit.CurHex;

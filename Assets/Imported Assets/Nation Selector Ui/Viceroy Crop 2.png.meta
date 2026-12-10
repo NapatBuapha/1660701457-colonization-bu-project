@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 2ff2bcac70ec0fa4baee3cc567a33a73
+guid: aa4f48c89d8aea04ba25c328838565cf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4821530343430527414
-    second: King_0
+      213: 4113829005332862926
+    second: 9_0
+  - first:
+      213: -215640629934891304
+    second: 9_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +49,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -100,23 +103,45 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: King_0
+      name: Viceroy_Nether
       rect:
         serializedVersion: 2
-        x: 498
-        y: 82
-        width: 1317
-        height: 422
+        x: 616
+        y: 287
+        width: 204
+        height: 575
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a466e0eb2bb761db0800000000000000
-      internalID: -4821530343430527414
+      spriteID: ec750913fa1471930800000000000000
+      internalID: 4113829005332862926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viceroy_Protu
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 286
+        width: 219
+        height: 576
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded6955df3e10df0800000000000000
+      internalID: -215640629934891304
       vertices: []
       indices: 
       edges: []
@@ -125,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: fe1e1a0ee41adb8499d88d741045436e
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      King_0: -4821530343430527414
+      Viceroy_Nether: 4113829005332862926
+      Viceroy_Protu: -215640629934891304
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
