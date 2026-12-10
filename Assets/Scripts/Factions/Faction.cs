@@ -8,14 +8,14 @@ public enum Nation
     Spain,
     Netherland,
     Portugal,
-    Sioux,
-    Tupi,
-    Iroquois,
-    Apache,
-    Aztec,
-    Huron,
-    Maya,
-    Inca
+    Calusa,
+    Powhatan,
+    Wampanoag,
+    Narragansett,
+    Pequot,
+    Mohegan,
+    Lenape,
+    Sakonnet
 }
 
 public class Faction : MonoBehaviour
@@ -83,13 +83,13 @@ public class Faction : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void FactionInit(FactionData data)

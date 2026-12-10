@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -6,6 +7,8 @@ public class SelectNation : MonoBehaviour
 {
     [SerializeField]
     private Sprite[] leaderSprites;
+    [SerializeField]
+    private List<GameObject> NationInformationPanels;
 
     [SerializeField]
     private Image leaderImage;
@@ -25,7 +28,7 @@ public class SelectNation : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        SelectEuropeNation(0);
     }
 
     // Update is called once per frame
@@ -36,11 +39,24 @@ public class SelectNation : MonoBehaviour
 
     public void SelectEuropeNation(int i)
     {
+        DisableAllNationMenu();
+
         index = i;
         Settings.playerNationId = index;
 
         if (leaderSprites[index] != null)
             leaderImage.sprite = leaderSprites[index];
+        if (NationInformationPanels[index] != null)
+            NationInformationPanels[index].SetActive(true);
+
+    }
+
+    private void DisableAllNationMenu()
+    {
+        foreach (var panels in NationInformationPanels)
+        {
+            panels.SetActive(false);
+        }
     }
 
     public void StartGame()

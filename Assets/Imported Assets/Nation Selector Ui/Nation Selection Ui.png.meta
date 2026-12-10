@@ -1,0 +1,255 @@
+fileFormatVersion: 2
+guid: 2e4743a16cf207d4fa9e7b84b26a8353
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2741513121377332983
+    second: Nation Selection Ui_0
+  - first:
+      213: -5188488268372785409
+    second: Nation Selection Ui_1
+  - first:
+      213: 1204459153664535149
+    second: Nation Selection Ui_2
+  - first:
+      213: -1649369687671358406
+    second: Nation Selection Ui_3
+  - first:
+      213: -7764346298727079676
+    second: Nation Selection Ui_4
+  - first:
+      213: 97853743301159256
+    second: Nation Selection Ui_5
+  - first:
+      213: -982954184397492271
+    second: Nation Selection Ui_6
+  - first:
+      213: 4529058652594022125
+    second: Nation Selection Ui_7
+  - first:
+      213: 6474788386927466264
+    second: Nation Selection Ui_8
+  - first:
+      213: 8883925865405409320
+    second: Nation Selection Ui_9
+  - first:
+      213: -3450075490655875937
+    second: Nation Selection Ui_10
+  - first:
+      213: -6641410373731495964
+    second: Nation Selection Ui_11
+  - first:
+      213: 34229622759961484
+    second: Nation Selection Ui_12
+  - first:
+      213: -9154842491615264124
+    second: Nation Selection Ui_13
+  - first:
+      213: -8154204586530956585
+    second: Nation Selection Ui_14
+  - first:
+      213: -498941286356428039
+    second: Nation Selection Ui_15
+  - first:
+      213: 5910640747438379613
+    second: Nation Selection Ui_16
+  - first:
+      213: -8772270594904808910
+    second: Nation Selection Ui_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nation Selection Ui_3
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 611
+        width: 315
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c3d0ff1034c19e0800000000000000
+      internalID: -1649369687671358406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nation Selection Ui_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 273
+        width: 391
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401e047bd208f3490800000000000000
+      internalID: -7764346298727079676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nation Selection Ui_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 414
+        width: 383
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fad2f62b876319f0800000000000000
+      internalID: -498941286356428039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4cbacda2745efca4385932436480a6ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nation Selection Ui_0: -2741513121377332983
+      Nation Selection Ui_1: -5188488268372785409
+      Nation Selection Ui_10: -3450075490655875937
+      Nation Selection Ui_11: -6641410373731495964
+      Nation Selection Ui_12: 34229622759961484
+      Nation Selection Ui_13: -9154842491615264124
+      Nation Selection Ui_14: -8154204586530956585
+      Nation Selection Ui_15: -498941286356428039
+      Nation Selection Ui_16: 5910640747438379613
+      Nation Selection Ui_17: -8772270594904808910
+      Nation Selection Ui_2: 1204459153664535149
+      Nation Selection Ui_3: -1649369687671358406
+      Nation Selection Ui_4: -7764346298727079676
+      Nation Selection Ui_5: 97853743301159256
+      Nation Selection Ui_6: -982954184397492271
+      Nation Selection Ui_7: 4529058652594022125
+      Nation Selection Ui_8: 6474788386927466264
+      Nation Selection Ui_9: 8883925865405409320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
